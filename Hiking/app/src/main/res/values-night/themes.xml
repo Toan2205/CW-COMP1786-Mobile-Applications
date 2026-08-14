@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style
+        name="Base.Theme.HikerManagementApp"
+        parent="Theme.Material3.DayNight.NoActionBar">
+        <item
+            name="colorPrimary">@color/light_green</item>
+        <item
+            name="colorSecondary">@color/emerald</item>
+    </style>
+</resources>

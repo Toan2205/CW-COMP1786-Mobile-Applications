@@ -1,0 +1,60 @@
+
+Welcome to React Native v0.81
+Starting dev server on http://localhost:8081
+
+
+                        ▒▒▓▓▓▓▒▒
+                     ▒▓▓▓▒▒░░▒▒▓▓▓▒
+                  ▒▓▓▓▓░░░▒▒▒▒░░░▓▓▓▓▒
+                 ▓▓▒▒▒▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▓▓
+                 ▓▓░░░░░▒▓▓▓▓▓▓▒░░░░░▓▓
+                 ▓▓░░▓▓▒░░░▒▒░░░▒▓▒░░▓▓
+                 ▓▓░░▓▓▓▓▓▒▒▒▒▓▓▓▓▒░░▓▓
+                 ▓▓░░▓▓▓▓▓▓▓▓▓▓▓▓▓▒░░▓▓
+                 ▓▓▒░░▒▒▓▓▓▓▓▓▓▓▒░░░▒▓▓
+                  ▒▓▓▓▒░░░▒▓▓▒░░░▒▓▓▓▒
+                     ▒▓▓▓▒░░░░▒▓▓▓▒
+                        ▒▒▓▓▓▓▒▒
+
+
+ WARN  the transform cache was reset.
+                Welcome to Metro v0.83.7
+              Fast - Scalable - Integrated
+
+
+ INFO  Dev server ready. Press Ctrl+C to exit.
+ INFO  Interactive mode is not supported in this environment
+ BUNDLE  ./index.js ░░░░░░░░░░░░░░░░ 0% (0/1)
+ BUNDLE  ./index.js ░░░░░░░░░░░░░░░░ 1% (1/1)
+ BUNDLE  ./index.js ▓░░░░░░░░░░░░░░░ 9% (3/90)
+ BUNDLE  ./index.js ▓░░░░░░░░░░░░░░░ 9% (13/146)
+ BUNDLE  ./index.js ▓░░░░░░░░░░░░░░░ 9% (32/181)
+ BUNDLE  ./index.js ▓▓░░░░░░░░░░░░░░ 15% (94/248)
+ BUNDLE  ./index.js ▓▓▓░░░░░░░░░░░░░ 24% (160/324)
+ BUNDLE  ./index.js ▓▓▓▓░░░░░░░░░░░░ 27% (194/376)
+ BUNDLE  ./index.js ▓▓▓▓▓░░░░░░░░░░░ 33% (269/466)
+ BUNDLE  ./index.js ▓▓▓▓▓░░░░░░░░░░░ 36% (322/530)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓░░░░░░░░ 51% (401/561)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 65% (507/626)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 65% (550/685)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 65% (551/687)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 66% (567/696)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 72% (606/761)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 72% (657/801)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 72% (695/855)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 72% (764/904)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 80% (840/934)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 94% (933/971)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 95% (975/1010)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 96% (1010/1040)
+ BUNDLE  ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99% (1066/1066)
+ BUNDLE  ./index.js 
+ INFO  Connection established to app='com.mhike' on device='sdk_gphone16k_x86_64 - 17 - API 37'.
+ INFO  [1m[7m💡 JavaScript logs have moved![22m They can now be viewed in React Native DevTools. Tip: Type [1mj[22m in the terminal to open (requires Google Chrome or Microsoft Edge).[27m
+ ERROR  [timeout] connection terminated with Device for app='com.mhike' on device='sdk_gphone16k_x86_64 - 17 - API 37' after not responding for 60 seconds.
+ INFO  Connection closed to device='sdk_gphone16k_x86_64 - 17 - API 37' for app='com.mhike' with code='1006' and reason=''.
+ INFO  Connection established to app='com.mhike' on device='sdk_gphone16k_x86_64 - 17 - API 37'.
+ ERROR  [timeout] connection terminated with Device for app='com.mhike' on device='sdk_gphone16k_x86_64 - 17 - API 37' after not responding for 60 seconds.
+ INFO  Connection closed to device='sdk_gphone16k_x86_64 - 17 - API 37' for app='com.mhike' with code='1006' and reason=''.
+ INFO  Connection established to app='com.mhike' on device='sdk_gphone16k_x86_64 - 17 - API 37'.
+ INFO  Connection closed to device='sdk_gphone16k_x86_64 - 17 - API 37' for app='com.mhike' with code='1006' and reason=''.

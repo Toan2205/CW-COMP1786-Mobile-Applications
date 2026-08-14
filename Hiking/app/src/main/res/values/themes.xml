@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style
+        name="Base.Theme.HikerManagementApp"
+        parent="Theme.Material3.DayNight.NoActionBar">
+        <item
+            name="colorPrimary">@color/forest_green</item>
+        <item
+            name="colorSecondary">@color/light_green</item>
+        <item
+            name="colorTertiary">@color/emerald</item>
+        <item
+            name="android:fontFamily">sans</item>
+        <item
+            name="android:statusBarColor">@color/forest_green</item>
+    </style>
+    <style
+        name="Theme.HikerManagementApp"
+        parent="Base.Theme.HikerManagementApp" />
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color
+        name="forest_green">#2E7D32</color>
+    <color
+        name="light_green">#81C784</color>
+    <color
+        name="emerald">#43A047</color>
+    <color
+        name="surface_green">#F1F8E9</color>
+    <color
+        name="text_dark">#212121</color>
+    <color
+        name="white">#FFFFFF</color>
+    <color
+        name="black">#000000</color>
+</resources>

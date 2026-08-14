@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string
+        name="app_name">M-Hike</string>
+    <string
+        name="home">Home</string>
+    <string
+        name="hikes">Hikes</string>
+    <string
+        name="map">Map</string>
+    <string
+        name="search_map_hint">Search a place</string>
+    <string
+        name="search">Search</string>
+    <string
+        name="settings">Settings</string>
+</resources>

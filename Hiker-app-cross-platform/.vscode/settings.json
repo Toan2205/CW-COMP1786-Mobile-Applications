@@ -1,0 +1,29 @@
+{
+  "files.associations": {
+    "*.gradle": "groovy"
+  },
+  "files.watcherExclude": {
+    "**/.git/**": true,
+    "**/.yarn/**": true,
+    "**/android/.gradle/**": true,
+    "**/android/**/build/**": true,
+    "**/node_modules/**": true
+  },
+  "gradle.java.home": "C:\\Program Files\\Android\\Android Studio\\jbr",
+  "gradle.nestedProjects": true,
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.import.exclusions": [
+    "**/.yarn/**",
+    "**/android/.gradle/**",
+    "**/android/**/build/**",
+    "**/node_modules/**"
+  ],
+  "java.import.gradle.java.home": "C:\\Program Files\\Android\\Android Studio\\jbr",
+  "java.jdt.ls.java.home": "C:\\Program Files\\Android\\Android Studio\\jbr",
+  "typescript.tsserver.exclude": [
+    "**/.yarn/**",
+    "**/android/.gradle/**",
+    "**/android/**/build/**",
+    "**/node_modules/**"
+  ]
+}
